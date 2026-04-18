@@ -1,0 +1,19 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  mail:
+    host: smtp.mailgun.org
+    username: siddhesh@sandbox1bd292103f7f42fb8924083b220bad98.mailgun.org
+
+jwt:
+  expiration-minutes: 15
+
+chirp:
+  email:
+    url: "https://chirp.siddheshcodes.com"
+  nginx:
+    required-proxy: true
+  rate-limit:
+    ip:
+      apply-limit: true

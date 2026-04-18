@@ -1,0 +1,20 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  mail:
+    host: smtp.mailgun.org
+    username: siddhesh@sandbox1bd292103f7f42fb8924083b220bad98.mailgun.org
+
+jwt:
+  expiration-minutes: 1000
+
+nginx:
+  require-proxy: false
+
+chirp:
+  email:
+    url: "http://localhost:8080"
+  rate-limit:
+    ip:
+      apply-limit: false
